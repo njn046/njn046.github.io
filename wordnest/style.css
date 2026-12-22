@@ -1,0 +1,19 @@
+@font-face{font-family:Gabarito;src:url(gabarito.ttf);font-weight:800;font-display:swap}
+:root{--bg:#ebf4fe;--ink:#243954;--soft:#4a5e7a;--link:#2f5fc4;--field:#abcbf8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif}
+header{background:var(--field);border-radius:0 0 28px 28px}
+header div,main{max-width:720px;margin:0 auto;padding:20px 20px}
+header div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+header a{color:var(--ink);font-weight:600;text-decoration:none;padding:10px 0}
+header a:hover{text-decoration:underline}
+header .name{display:flex;align-items:center;gap:12px;font:800 22px/1 Gabarito,sans-serif;margin-right:auto}
+header img{width:44px;height:44px;border-radius:10px}
+main{padding-bottom:64px}
+h1,h2{font-family:Gabarito,sans-serif;font-weight:800;text-wrap:balance}
+h1{font-size:2.2rem;line-height:1.15;margin:20px 0 4px}
+h2{font-size:1.35rem;line-height:1.25;margin:32px 0 6px}
+p{margin:0 0 12px}ul{margin:0 0 12px;padding-left:22px}li{margin-bottom:6px}
+main a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:4px}
+.date{color:var(--soft)}
